@@ -1,6 +1,6 @@
 {
   "availability": "в наявності",
-  "fail_count": 5,
+  "fail_count": 0,
   "history": [
     {
       "price": 97.89,
@@ -19,27 +19,27 @@
       "t": "2026-10-20T19:40:53+00:00"
     }
   ],
-  "last_check": "2026-12-06T18:24:05+00:00",
-  "last_error": "ScraperAPI: RuntimeError premium: HTTP 401: Unauthorized request, please make sure your API key is valid. | curl_cffi (Chrome-фінгерпринт): HTTPError HTTP Error 403:  | прямий запит: HTTPError 400 Client Error: Bad Request for url: https://www.douglas.de/de/p/5011160013 | cloudscraper: HTTPError 400 Client Error: Bad Request for url: https://www.douglas.de/de/p/5011160013 | r.jina.ai: відповідь замала (340)",
-  "last_ok": "2026-11-30T22:59:59+00:00",
+  "last_check": "2026-12-07T23:27:33+00:00",
+  "last_ok": "2026-12-07T23:27:33+00:00",
   "min_price": 74.99,
   "old_price": null,
   "price": 94.0,
   "promo_codes": [
-    "BOX"
+    "APP",
+    "XMASGIFT"
   ],
   "promo_lines": [
     "2 Gratis-Proben nach Wahl ab 10 €¹",
-    "[GRATIS: Nikolaus Box mit 5 Highlights zur Bestellung ab 119 €](https://www.douglas.de/de/c/geschenkaktion/33)Code:BOX",
+    "[–20% ohne Code + 5 % in der App (Code: APP). On top: Weihnachtskugel zum Geschenke-Shopping ab 79 € (Code: XMASGIFT)](https://www.douglas.de/de/cp/angebote/angebote)",
     "* [Angebote](https://www.douglas.de/de/cp/angebote/angebote)Angebote Menü öffnen",
-    "* [Cyber Monday](https://www.douglas.de/de/c/cyber-monday/31?q=:relevance:flagName:SALE)",
+    "* [Gutscheine](https://www.douglas.de/de/c/geschenke/geschenkgutschein/0809)",
     "* [Sale](https://www.douglas.de/de/c/preis-tipp/beauty-sale/0582?q=:relevance:flagName:SALE)",
     "![Image 7: Icon Achtung: Kann allergische Hautreaktionen verursachen.](https://www.douglas.de/public/GHS07.9b16b0988cbf60ab.svg)",
     "* 2 Gratis-Proben nach Wahl ab 10 € ¹",
     "## Abonnier den Douglas-Newsletter und sicher dir einen 20%-Gutschein einlösbar auf den jeweils aktuellen Preis²!",
     "Erfahre ab sofort alles über die neuesten Beauty-Trends und Angebote.",
     "2 Gratis-Proben nach Wahl",
-    "* [Douglas Gutschein](https://www.douglas.de/de/p/3001001433)",
+    "* [Studentenrabatt](https://www.douglas.de/de/c/studentenrabatt/9926)",
     "* [Douglas Angebote](https://www.douglas.de/de/cp/angebote/angebote)"
   ],
   "scraperapi_mode": "premium",
