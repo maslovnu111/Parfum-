@@ -17,20 +17,23 @@
     {
       "price": 94.0,
       "t": "2026-10-20T19:40:53+00:00"
+    },
+    {
+      "price": 97.69,
+      "t": "2026-12-10T00:27:42+00:00"
     }
   ],
-  "last_check": "2026-12-08T21:38:35+00:00",
-  "last_ok": "2026-12-08T21:38:35+00:00",
+  "last_check": "2026-12-10T00:27:42+00:00",
+  "last_ok": "2026-12-10T00:27:42+00:00",
   "min_price": 74.99,
   "old_price": null,
-  "price": 94.0,
+  "price": 97.69,
   "promo_codes": [
-    "APP",
-    "XMASGIFT"
+    "XMAS"
   ],
   "promo_lines": [
     "2 Gratis-Proben nach Wahl ab 10 €¹",
-    "[–20% ohne Code + 5 % in der App (Code: APP). On top: Weihnachtskugel zum Geschenke-Shopping ab 79 € (Code: XMASGIFT)](https://www.douglas.de/de/cp/angebote/angebote)",
+    "[GRATIS: Xmas Bag mit 5 Minis zur App-Bestellung ab 109 €](https://www.douglas.de/de/c/geschenkaktion/33)Code:XMAS",
     "* [Angebote](https://www.douglas.de/de/cp/angebote/angebote)Angebote Menü öffnen",
     "* [Gutscheine](https://www.douglas.de/de/c/geschenke/geschenkgutschein/0809)",
     "* [Sale](https://www.douglas.de/de/c/preis-tipp/beauty-sale/0582?q=:relevance:flagName:SALE)",
