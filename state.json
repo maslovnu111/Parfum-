@@ -1,6 +1,6 @@
 {
   "availability": "в наявності",
-  "fail_count": 10,
+  "fail_count": 0,
   "history": [
     {
       "price": 97.89,
@@ -21,20 +21,23 @@
     {
       "price": 97.69,
       "t": "2026-12-10T00:27:42+00:00"
+    },
+    {
+      "price": 94.0,
+      "t": "2026-12-20T15:29:08+00:00"
     }
   ],
-  "last_check": "2026-12-19T15:15:40+00:00",
-  "last_error": "ScraperAPI: RuntimeError premium: HTTP 401: Unauthorized request, please make sure your API key is valid. | curl_cffi (Chrome-фінгерпринт): HTTPError HTTP Error 403:  | прямий запит: HTTPError 400 Client Error: Bad Request for url: https://www.douglas.de/de/p/5011160013 | cloudscraper: HTTPError 400 Client Error: Bad Request for url: https://www.douglas.de/de/p/5011160013 | r.jina.ai: відповідь замала (340)",
-  "last_ok": "2026-12-10T00:27:42+00:00",
+  "last_check": "2026-12-20T15:29:08+00:00",
+  "last_ok": "2026-12-20T15:29:08+00:00",
   "min_price": 74.99,
   "old_price": null,
-  "price": 97.69,
+  "price": 94.0,
   "promo_codes": [
-    "XMAS"
+    "WINTER"
   ],
   "promo_lines": [
     "2 Gratis-Proben nach Wahl ab 10 €¹",
-    "[GRATIS: Xmas Bag mit 5 Minis zur App-Bestellung ab 109 €](https://www.douglas.de/de/c/geschenkaktion/33)Code:XMAS",
+    "[AB 79 €: 20 % auf vieles & 5 % auf Sale (Code: WINTER) – bis 21.12. bestellen & pünktlich zu Xmas erhalten!](https://www.douglas.de/de/cp/angebote/angebote)",
     "* [Angebote](https://www.douglas.de/de/cp/angebote/angebote)Angebote Menü öffnen",
     "* [Gutscheine](https://www.douglas.de/de/c/geschenke/geschenkgutschein/0809)",
     "* [Sale](https://www.douglas.de/de/c/preis-tipp/beauty-sale/0582?q=:relevance:flagName:SALE)",
